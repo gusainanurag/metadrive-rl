@@ -1,0 +1,13 @@
+# Model files — host on Drive/Kaggle instead
+*.zip
+*.pkl
+
+# Environment and cache
+metadrive-env/
+__pycache__/
+*.pyc
+
+# Training outputs — too large
+checkpoints/
+logs/
+outputs/
