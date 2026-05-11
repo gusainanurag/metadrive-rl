@@ -57,7 +57,7 @@ Agent reaches the destination in 91.4 steps on average. Optimal at full throttle
 ## Setup
 
 ```bash
-git clone https://github.com/gusainanurag58/metadrive-rl
+git clone https://github.com/gusainanurag/metadrive-rl
 cd metadrive-rl
 pip install -r requirements.txt
 ```
@@ -101,7 +101,7 @@ python record_kaggle_output.py
 
 Saves `agent_demo.mp4` to the project root.
 
-Pretrained model: [Google Drive / Kaggle link]
+Pretrained model: https://drive.google.com/drive/folders/1Q3GbAj6z_7qhFEpFFl9xP8FAx1Fo6s7P?usp=sharing
 
 ---
 
